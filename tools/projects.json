@@ -1,0 +1,81 @@
+{
+  "naskh": {
+    "license": "GPL 3",
+    "branch": "main",
+    "aur": "naskh",
+    "page": true
+  },
+  "dabt": {
+    "license": "MIT",
+    "branch": "main",
+    "aur": "dabt-git",
+    "page": true,
+    "version": "dabt/__init__.py"
+  },
+  "kashf": {
+    "license": "GPL 3",
+    "branch": "main",
+    "aur": "kashf",
+    "page": true
+  },
+  "yusr": {
+    "license": "MIT",
+    "branch": "master",
+    "aur": "yusr-git",
+    "page": true
+  },
+  "imla": {
+    "license": "GPL · LGPL · MPL",
+    "branch": "main",
+    "page": true
+  },
+  "siyaq": {
+    "license": "MIT",
+    "branch": "main",
+    "page": true
+  },
+  "qiyas": {
+    "license": "OFL 1.1",
+    "branch": "main",
+    "page": true
+  },
+  "qatf": {
+    "license": "MIT",
+    "branch": "arabic",
+    "page": true
+  },
+  "st-arabic": {
+    "license": "MIT",
+    "branch": "arabic",
+    "aur": "st-arabic-git",
+    "page": true
+  },
+  "dmenu-arabic": {
+    "license": "MIT",
+    "branch": "arabic",
+    "aur": "dmenu-arabic-git",
+    "page": true
+  },
+  "poppler-arabic": {
+    "license": "GPL 2",
+    "branch": "main",
+    "page": true
+  },
+  "arabic-terminal-tests": {
+    "license": "MIT",
+    "branch": "main",
+    "page": true,
+    "version": false
+  },
+  "irab": {
+    "license": "MIT · CC BY-SA 3.0",
+    "branch": "main",
+    "version": false
+  },
+  "arabic-reference": {
+    "license": "MIT · CC BY 4.0",
+    "branch": "main",
+    "page": true,
+    "version": false
+  }
+}

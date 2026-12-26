@@ -1,0 +1,31 @@
+name: badges
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["tools/**", ".github/workflows/badges.yml"]
+permissions:
+  contents: write
+concurrency: badges
+jobs:
+  draw:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install uharfbuzz==0.57.0
+      - run: python tools/badges.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - if: ${{ !cancelled() }}
+        run: |
+          git add badges
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update the badges"
+          git push
